@@ -7,6 +7,7 @@ import {
   FaHeadset,
   FaBuilding,
   FaBoxes,
+  FaPhoneAlt,
   FaExternalLinkAlt 
 } from 'react-icons/fa';
 
@@ -59,6 +60,14 @@ export default function App() {
       url: 'https://sales.techcrm.cc',
       icon: <FaChartLine />,
       color: 'var(--color-sales)'
+    },
+    {
+      id: 'telecaller',
+      title: 'Telecaller & Lead Qualification',
+      description: 'Central calling workspace for lead screening, follow-up tracking, and branch handovers.',
+      url: 'https://telecaller.techcrm.cc/login',
+      icon: <FaPhoneAlt />,
+      color: 'var(--color-telecaller)'
     },
     {
       id: 'crm',
