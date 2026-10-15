@@ -62,8 +62,8 @@ export default function App() {
       color: 'var(--color-sales)'
     },
     {
-      id: 'sales coordinator',
-      title: 'Telecaller & Lead Qualification',
+      id: 'telecaller',
+      title: 'Sales Coordinator & Lead Qualification',
       description: 'Central calling workspace for lead screening, follow-up tracking, and branch handovers.',
       url: 'https://telecaller.techcrm.cc/login',
       icon: <FaPhoneAlt />,
